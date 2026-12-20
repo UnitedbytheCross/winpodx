@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "repository": "UnitedbytheCross/winpodx",
+  "repositoryId": "1243971532",
+  "repositoryCreatedAt": "2026-05-19",
+  "updatedAt": "2026-12-20T09:27:51.857Z",
+  "observedFrom": "2026-12-20",
+  "backfill": {
+    "generatedAt": "2026-12-20T09:27:51.857Z",
+    "basis": "currently-active-stargazers",
+    "limitation": "Stars removed before the first collection cannot be recovered."
+  },
+  "points": [
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "source": "observed"
+    }
+  ]
+}
