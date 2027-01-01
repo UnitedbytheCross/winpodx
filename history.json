@@ -3,7 +3,7 @@
   "repository": "UnitedbytheCross/winpodx",
   "repositoryId": "1243971532",
   "repositoryCreatedAt": "2026-05-19",
-  "updatedAt": "2026-12-31T11:03:54.331Z",
+  "updatedAt": "2027-01-01T11:12:17.522Z",
   "observedFrom": "2026-12-20",
   "backfill": {
     "generatedAt": "2026-12-20T09:27:51.857Z",
@@ -68,6 +68,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0,
+      "source": "observed"
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "source": "observed"
     }
